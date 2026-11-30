@@ -1,0 +1,7 @@
+services:
+  resilienceguard:
+    build: .
+    container_name: resilienceguard
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
